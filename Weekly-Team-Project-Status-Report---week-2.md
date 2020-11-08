@@ -9,7 +9,8 @@ Anastasia Gurskaia
 
 Victor Matsyschen 
 
-Conner Hofheins_**
+Conner Hofheins
+Anna Tarasiuk_**
 
 
 [GitHub Link]( https://github.com/TeamOne2020/GroupProject )
