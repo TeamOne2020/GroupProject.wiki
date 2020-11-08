@@ -43,11 +43,10 @@ _**Activity Flow Diagram**_
 
 
 _**Use Case Scenario**_
-https://github.com/TeamOne2020/Images/blob/master/UseCaseScinario.png
 
+![](https://github.com/TeamOne2020/Images/blob/master/UseCaseScinario.png)
 _**Class Diagrams**_
 ![](https://github.com/TeamOne2020/Images/blob/master/ClassDiagram.png)
 
 _**Sequence Diagrams**_
- https://github.com/TeamOne2020/Images/blob/master/SequenceDiagram.png
-
+![]( https://github.com/TeamOne2020/Images/blob/master/SequenceDiagram.png)
