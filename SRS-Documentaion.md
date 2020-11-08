@@ -29,7 +29,7 @@ The user has decided to go out on their lunch break and sees that there are seve
 _**Test Plan**_
 
 | Requirement       | Test       | 
-| ------------- |:-------------:|
+| ------------- |:-------------|
 | 1.	Launch Site           | Does the website open and load to the home screen? | 
 | 2.	Home Screen           | Does the home page feature recommended restaurants and the searching tools?| 
 |3.	Browse Restaurants    | Can you search the restaurants by different categories, does the site pull the correct results from the API? | 
