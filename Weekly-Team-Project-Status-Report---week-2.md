@@ -31,15 +31,15 @@ Conner Hofheins_**
 | ID| Task Name| Dependencies | Resources | Duration | Start Date | Stop Date | Staff|
 | - |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | 1 | Send necessary documents to Lead for Submission   | All team members finish  | - | - |11/2|11/8 |All|
-| 2 | Submit Assignment via Canvas  | All team members finish  | - | - |117|11/8 |Victor|
+| 2 | Submit Assignment via Canvas  | ID 1  | - | - |11/7|11/8 |Victor|
 
 
 **_Current tasks_**
 
 | ID| Task Name| Percent Complete| Staff| Issues| Acceptance Review |
 | - |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-| 1 | Create TOR Diagram  | 0%  | Anna - Victor | - | 11/8 |
-| 2 | Create CRC  | 0%  | Anna - Victor | - | 11/8 |
+| 1 | Create TOR Diagram  |   | Anna - Victor | - | 11/8 |
+| 2 | Create CRC  | | Anna - Victor | - | 11/8 |
 
 **_Completed tasks_**
 
