@@ -20,7 +20,7 @@ Conner Hofheins_**
 | Roles| Team Member - Primary| Team Member - Secondary |
 | ------------- |:-------------:|:-----:|
 | Lead           | Victor Matsyshen                 | Amber Dulz         |
-| Scribe         | Conner Hofheins/Anna Tarasiuk    | Anastasia Gurskaia |
+| Scribe / Documentation        | Conner Hofheins/Anna Tarasiuk    | Anastasia Gurskaia |
 | Communications | Amber Dulz                       | Conner Hofheins    |
 | Merge Managment| Anastasia Gurskaia               | Victor Matsyshen   |
 
