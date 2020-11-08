@@ -1,6 +1,13 @@
-## _**10/31/2020**_
+## _**11/1/2020**_
 
 **_Staffing_**
+
+| Roles| Team Member - Primary| Team Member - Secondary |
+| ------------- |:-------------:|:-----:|
+| Lead           | Victor Matsyshen   | Amber Dulz         |
+| Scribe         | Conner Hofheins    | Anastasia Gurskaia |
+| Communications | Amber Dulz         | Conner Hofheins    |
+| Merge Managment| Anastasia Gurskaia | Victor Matsyshen   |
  
 **_Task List – Work Breakdown Structure (WBS)_**
  
