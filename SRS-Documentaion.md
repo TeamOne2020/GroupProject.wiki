@@ -51,3 +51,12 @@ _**Class Diagrams**_
 
 _**Sequence Diagrams**_
 ![]( https://github.com/TeamOne2020/Images/blob/master/SequenceDiagram.png)
+
+_**ERD Diagram**_
+![](https://github.com/TeamOne2020/Images/blob/master/ERD_Diagram.PNG)
+
+_**State Diagram**_
+![](https://github.com/TeamOne2020/Images/blob/master/State_Diagram.PNG)
+
+_**Preliminary Interface Designs.**_
+![](https://github.com/TeamOne2020/Images/blob/master/Menu%20App.png)
