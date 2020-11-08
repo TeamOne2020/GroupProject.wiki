@@ -18,7 +18,7 @@ The user has decided to go out on their lunch break and sees that there are seve
 
 1.	Launch Site
 2.	Enter Home Screen 
-3.	View featured restaurants or browse by selected category.
+3.	View featured restaurants or browse by the selected category.
 4.	Decide on the browsing category
 5.	View the list of restaurants. 
 6.	Select a restaurant and see a detailed view. 
@@ -28,29 +28,12 @@ The user has decided to go out on their lunch break and sees that there are seve
 
 ## _**Test Plan**_
 
-Requirement	Test
-1.	Launch Site	Does the website open and load to the home screen?
-2.	Home Screen	Does the home page feature recommended restaurants and the searching tools?
-3.	Browse Restaurants 	Can you search the restaurants by different categories, does the site pull the correct results from the API?
-4.	Select the Restaurants	Can you select a restaurant from the list view and open a detailed view?
-5.	Menu Info and Navigation	Does the selected restaurant’s menu items load properly?
-6.	Restaurant Info	Is the restaurant info correct and accessible? 
-7.	Navigation handling	Can you move between the detailed view back to the list view?
-8.	Link handling	Do all the external links in detailed view work?
+## _**Activity Flow Diagram**_
 
+## _**Use Case Scenario**_
 
+## _**Class Diagrams**_
 
-
-
-
-
-
-Activity Flow Diagram
- 
-Use Case Scenario 
- 
-Class Diagrams
- 
-Sequence Diagrams
+## _**Sequence Diagrams**_
  
 
