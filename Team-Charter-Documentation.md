@@ -1,4 +1,3 @@
-# _**Team Charter**_<br/>
 
 ## **_Team Information_**
 
