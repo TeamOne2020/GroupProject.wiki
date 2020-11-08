@@ -1,0 +1,56 @@
+## _**Project Statement**_
+
+This app is created to provide users with detailed information on restaurant menus, compiling the latest menu information, from small local start-ups to huge restaurant franchises.   
+
+There are currently few mainstream resources for users to have a one-stop app that allows them to see detailed menus, including price, photos, reviews, etc. This app could become a great tool for users trying new locations, as well as a resource for restaurants to attract more customers. 
+
+## _**Scope and Scale**_
+
+This app is designed to be a functional, user-focused online menu. After the user opens the app, they can explore a variety of restaurants by location, name, restaurant category, ratings, etc. The restaurant and menu data would be accessed using Open Menu API, the largest and most thorough database of standardized restaurant cataloging. The user is then given a number of restaurant options based on their search and can open any specific option to see their menus and additional information. Menus are broken up into category tabs, with menu items in a list view containing photos, a description, price, etc. The additional information section will include links to external content like the restaurant website, reservations page, or a directions link.  
+
+While the foundations of the app may seem rather simplistic, the purpose of the app is to have a clean and minimalistic design. And while outside of our current scope, there are many ways that the user experience could be improved. While it’s always a possibility to expand the scope, one direction that I don’t want this app to take is becoming a direct delivery service similar to Uber Eats or Door Dash, as the apps primary function should be a menu resource. 
+
+## _**User Narrative**_
+
+The user has decided to go out on their lunch break and sees that there are several similar fast food places nearby. Unfamiliar with all of the menu items and prices for the various fast food places the user decides to open the app and arrives at the home screen. The home screen allows them to choose from a variety of search options, as well as a few featured restaurants that the app recommends the user. The user isn’t interested in the featured restaurants at the moment and decides to search between the menus of the local restaurants. The user can search for restaurants based on proximity, cuisine category, ratings, open hours, etc. Once they select a search filter, the user will be displayed a vertically scrolling list of restaurants matching the search criteria. In this case, the user searches by proximity and using their GPS data or Zipcode, are able to quickly get a list of the nearby fast-food restaurants. The user selects on their desired restaurant from the list view and an expanded view is brought up featuring the restaurant’s menu, as well as additional external information. From there the user decides to search between the various restaurants burgers and compares the items between two or three different locations. He decides on his preference and can now go confidently into the restaurant knowing their order ahead of time. 
+
+## _**List of steps**_
+
+1.	Launch Site
+2.	Enter Home Screen 
+3.	View featured restaurants or browse by selected category.
+4.	Decide on the browsing category
+5.	View the list of restaurants. 
+6.	Select a restaurant and see a detailed view. 
+7.	View restaurant’s menu categories and items, or restaurants external information.
+8.	Decide to progress to restaurant external links or return to the list.
+9.	Close the app. 
+
+## _**Test Plan**_
+
+Requirement	Test
+1.	Launch Site	Does the website open and load to the home screen?
+2.	Home Screen	Does the home page feature recommended restaurants and the searching tools?
+3.	Browse Restaurants 	Can you search the restaurants by different categories, does the site pull the correct results from the API?
+4.	Select the Restaurants	Can you select a restaurant from the list view and open a detailed view?
+5.	Menu Info and Navigation	Does the selected restaurant’s menu items load properly?
+6.	Restaurant Info	Is the restaurant info correct and accessible? 
+7.	Navigation handling	Can you move between the detailed view back to the list view?
+8.	Link handling	Do all the external links in detailed view work?
+
+
+
+
+
+
+
+
+Activity Flow Diagram
+ 
+Use Case Scenario 
+ 
+Class Diagrams
+ 
+Sequence Diagrams
+ 
+
