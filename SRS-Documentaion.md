@@ -40,6 +40,7 @@ _**Test Plan**_
 | 8.	Link handling             | Do all the external links in detailed view work? | 
 
 _**Activity Flow Diagram**_
+![](https://github.com/TeamOne2020/Images/blob/master/ActivityFlowDiagram.png)
 
 
 _**Use Case Scenario**_
