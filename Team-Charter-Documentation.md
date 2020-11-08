@@ -1,4 +1,4 @@
-## **_Team Charter_** <br/>
+# _**Team Charter**_<br/>
 
 ## **_Team Information_**
 
@@ -74,18 +74,22 @@ Compiling written assignments.<br/>
 
 The tasks and responsibilities between each team member are subject to change as we continue in this group project, roles are flexible and if additions or changes need to be made to the workload, we can re-appoint responsibilities. 
 
-Team Meetings - Expectations and Responsibilities
-Team meetings are scheduled every ___ from 3 pm to 4 pm. The meetings will take place using a Microsoft Teams group, as all team members have access to a team's account using their BC email, and familiarity with the program layout.  
+## _**Expectations and Responsibilities**_
+Team meetings are scheduled every Monday, Wednesday, and Saturday from 3 pm to 4 pm. The meetings will take place using a Microsoft Teams group, as all team members have access to a team's account using their BC email, and familiarity with the program layout.  
+
 Each meeting will have members play specific roles, in order to make sure that meetings are efficient and address all necessary items. The communications director will be responsible for calling all meetings and contacting members if they are not present.
 The Project Lead will be responsible for having a meeting plan, that covers all weekly deliverable items, as well as coordinating roles and responsibilities of other teammates. 
+
 The Scribe will be responsible for recording the conversation in key points and turning that into a weekly meeting recap, that will be used in our weekly Team Status Report. This information may also be helpful to members that may have missed team meetings. Additionally, the scribe will have a log of the team chat and meeting participation.
+
 While meeting participation is necessary, our team has a varied schedule with the possibility that members will miss certain meetings. In that case, members will have to contact either the Project Lead or Communications Director in order to update the team on their involvement and progress. Contacting and updating the team ahead of the meeting is preferred, as the team can discuss missing members' topics and weekly goals.  If a member is repeatedly missing meetings or falling short of expectations the other remembers will follow the set write-up procedures and report those incidents. 
 
-Equal Commitment
+## _**Equal Commitment**_
 Each team member will be expected to complete their assigned tasks within the projects assigned deadlines. This includes but is not limited to, project research, writing code, testing and debugging code, participating in meetings, and performing their additional assigned roles.
 Each member is willing and able to participate in our team project and fulfill their required tasks and deliverables. All work will be done to the best of ability and quality. 
-Victor Matsyshen, Amber Dulz, Anastasia Gurskaia, Conner Hofheins, 
 
-Conflict Management Plan
-In team meetings, conflict management will take place during member discussion time, allowing us to settle miscommunications, disagreements or missed deadlines by adjusting workflow and responsibility. 
+_Victor Matsyshen, Amber Dulz, Anastasia Gurskaia, Conner Hofheins_
+
+## _**Conflict Management Plan**_
+In team meetings, conflict management will take place during member discussion time, allowing us to settle miscommunications, disagreements, or missed deadlines by adjusting workflow and responsibility. 
 If a team member is repeatedly missing deliverables or is unresponsive, a report will be created by the other team members that will be sent off to Phil in order to keep track of team performance and would result in a team member's removal after three escalations. 
