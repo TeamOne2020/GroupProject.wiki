@@ -51,6 +51,8 @@ _**Class Diagrams**_
 
 _**Sequence Diagrams**_
 ![](https://github.com/TeamOne2020/Images/blob/master/sequenceDiagramUpdate.JPG)
+
+
 _**ERD Diagram**_
 ![](https://github.com/TeamOne2020/Images/blob/master/ERD_Diagram.PNG)
 
