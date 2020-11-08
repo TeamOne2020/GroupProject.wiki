@@ -26,14 +26,14 @@ The user has decided to go out on their lunch break and sees that there are seve
 8.	Decide to progress to restaurant external links or return to the list.
 9.	Close the app. 
 
-## _**Test Plan**_
+_**Test Plan**_
 
-## _**Activity Flow Diagram**_
+_**Activity Flow Diagram**_
 
-## _**Use Case Scenario**_
+_**Use Case Scenario**_
 
-## _**Class Diagrams**_
+_**Class Diagrams**_
 
-## _**Sequence Diagrams**_
+_**Sequence Diagrams**_
  
 
