@@ -12,7 +12,7 @@ While the foundations of the app may seem rather simplistic, the purpose of the 
 
 ## _**User Narrative**_
 
-The user has decided to go out on their lunch break and sees that there are several similar fast food places nearby. Unfamiliar with all of the menu items and prices for the various fast food places the user decides to open the app and arrives at the home screen. The home screen allows them to choose from a variety of search options, as well as a few featured restaurants that the app recommends the user. The user isn’t interested in the featured restaurants at the moment and decides to search between the menus of the local restaurants. The user can search for restaurants based on proximity, cuisine category, ratings, open hours, etc. Once they select a search filter, the user will be displayed a vertically scrolling list of restaurants matching the search criteria. In this case, the user searches by proximity and using their GPS data or Zipcode, are able to quickly get a list of the nearby fast-food restaurants. The user selects on their desired restaurant from the list view and an expanded view is brought up featuring the restaurant’s menu, as well as additional external information. From there the user decides to search between the various restaurants burgers and compares the items between two or three different locations. He decides on his preference and can now go confidently into the restaurant knowing their order ahead of time. 
+The user has decided to go out on their lunch break and sees that there are several similar fast food places nearby. Unfamiliar with all of the menu items and prices for the various fast food places the user decides to open the app and arrives at the home screen. The home screen allows them to choose from a variety of search options, as well as a few featured restaurants that the app recommends the user. The user isn’t interested in the featured restaurants at the moment and decides to search between the menus of the local restaurants. The user can search for restaurants based on proximity, cuisine category, ratings, open hours, etc. Once they select a search filter, the user will be displayed a vertically scrolling list of restaurants matching the search criteria. In this case, the user searches by proximity and using their GPS data or Zipcode, are able to quickly get a list of the nearby fast-food restaurants. The user selects on their desired restaurant from the list view and an expanded view is brought up featuring the restaurant’s menu, as well as additional external information. From there the user decides to search between the various restaurant burgers and compares the items between two or three different locations. He decides on his preference and can now go confidently into the restaurant knowing their order ahead of time. 
 
 ## _**List of steps**_
 
@@ -39,19 +39,54 @@ _**Test Plan**_
 | 7.	Navigation handling       | Can you move between the detailed view back to the list view? | 
 | 8.	Link handling             | Do all the external links in detailed view work? | 
 
+## _**System Technical Requirments**_
+
+**Hardware Requirements**
+
+The user has to have a web-enabled device that can open our menu program.
+
+The user must have a downloaded browser capable of reading a web page, created in HTML/CSS/Javascript languages.
+
+The user must have stable access to an internet connection.
+
+Users must have GPS enabled for specific program functionality. 
+
+**Order of Operation**
+1. The application should have a home page that offers two restaurant search options: random and by preference. 
+
+1. The application should offer a random restaurant if the user chooses the recommended restaurant. 
+
+1. The application should transfer users to the page with search options. 
+
+1. The search options page should give a choice of what type of search the user prefers: Search by category, search by price, search by location, search by name.   
+
+1. Search by category option should include category names: Pizza, Burgers, Salads, Tacos, Vegan, Steak, Fast Food. 
+
+1. Search by price option should include the minimum price and maximum price field to fill out. 
+
+1. Search by location option should allow users to use the GPS systems and enter the location. 
+
+1. Search by Name option should allow users to enter the preferred restaurant name. 
+
+1. After the User fills the preferences, the application should list the restaurants that match the preferences. 
+
+1. The application should provide a menu and information about restaurants after the restaurant would be chosen.  
+
+1. Each page should have a “back” option to return to the previous page.
+
+## _**Tables and Diagrams**_
+
 _**Activity Flow Diagram**_
 ![](https://github.com/TeamOne2020/Images/blob/master/ActivityFlowDiagram.png)
 
-
 _**Use Case Scenario**_
-
 ![](https://github.com/TeamOne2020/Images/blob/master/UseCaseScinario.png)
-_**Class Diagrams**_
+
+_**Class Diagrams**_<br/>
 ![](https://github.com/TeamOne2020/Images/blob/master/ClassDiagram.png)
 
-_**Sequence Diagrams**_
+_**Sequence Diagrams**_<br/>
 ![](https://github.com/TeamOne2020/Images/blob/master/sequenceDiagramUpdate.JPG)
-
 
 _**ERD Diagram**_
 ![](https://github.com/TeamOne2020/Images/blob/master/ERD_Diagram.PNG)
