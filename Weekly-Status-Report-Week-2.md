@@ -37,6 +37,8 @@ _**Staffing**_
 | 7 | Create System Technical Requirements  | 11/7 | Anastasia| 11/8  |
 | 8 | Upload documents to GitHub Wiki | 11/8 | Anastasia/Victor| 11/8  |
 | 9 | Sequence Diagrams | 11/7 | Conner| 11/8  |
+|10 | Create TOR Diagram | 11/8 | Victor | 11/8 |
+|11 | Create CRC Diagram | 11/8 | Victor | 11/8 |
 
 **_Activity Summary_**
 
