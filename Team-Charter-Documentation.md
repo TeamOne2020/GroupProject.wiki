@@ -2,7 +2,7 @@
 ## **_Team Information_**
 
 **Team Name** <br/>
-Team 1 <br/>
+Foodies <br/>
 
 **Team Members** <br/>
 Amber Dulz, Anastasia Gurskaia, Conner Hofheins, 
