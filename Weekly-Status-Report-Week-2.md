@@ -21,8 +21,8 @@ _**Staffing**_
 
 | ID| Task Name| Percent Complete| Staff| Issues| Acceptance Review |
 | - |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-| 1 | Create TOR Diagram  |   | Anna - Victor | - | 11/8 |
-| 2 | Create CRC  | | Anna - Victor | - | 11/8 |
+| 1 | All current tasks have been complete!  |  - | - | - | 11/8 |
+
 
 **_Completed tasks_**
 
