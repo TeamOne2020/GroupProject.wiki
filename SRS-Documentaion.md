@@ -66,21 +66,33 @@ _**CRC Diagram**_
 
 | Class     | Collaborator      | Responsibility |
 | ------------- |:-------------|:-------------|
-| User | Device Settings  | Configure the program's display and layout based on users' device settings.   |
-|  |Navigation   | Determine that the user navigates to various parts of the program.   |
-|  | -  | -  |
-|Search  |Search Category|Return the program's search options, including search by name or various categories.|
-|        | Search Options | Modify the results of the search based on search category |
-|   | -  | -  |
-|Restaurant   |Restaurant Info  | Return restaurant info in both the limited and expanded views to the user |
-|  |Menu Info  |Return the Menu API's menu information  |
-|  |External Links|Return a selected restaurant's public info  |
-|   | -  | -  |
-| External Info | Restaurant Class |Collaberate with the previous restaurant class to select specific API info  |
-|  | Restaurant API |Retrive useful info including open hours, phone, etc. |
-|   | -  | -  |
-| Menu |Menu API Library| Access the menu API's library |
-|  | Restaurant Class |Collaberate with the previous restaurant class to select specific Menu API info  |
+| User | Device Settings |  Receives the users display data   |
+|      |Navigation       | Load new page elements   |
+||-|-|
+|Search  |Search Category|Retives search categories|
+|        |Search Options| Displays search results |
+||-|-|
+|Restaurant   |Restaurant Info  | Displays restaurant info in the search limited view|
+|  |Menu Info  |Creates a template for the restaurant menu |
+|  |External Links|Displays restaurant info in the search expanded view|
+||-|-|
+| External Info | Restaurant Class |Displays menu for specific restaurant  |
+|  | Restaurant API |Displays specific expanded info view for a selected restaurant |
+||-|-|
+| Menu |Menu API Library| Accesses the Menu API for a selected restaurant |
+|  | Restaurant Class |Displays the Menu API in an organized method.   |
 
-
-
+_**TOR Diagram**_
+| Task     | Object   | Responsibility |
+| ------------- |:-------------|:-------------|
+|Retive users display data|displaySettings()|Configure the program display and layout based on users' device settings.|
+|Load new page elements|movePage()|Determine that the user navigates to various parts of the program.|
+|Retives search categories|search()|Return the program search options, including search by name or various categories.|
+|Displays search results|displaySearch()|Modify the results of the search based on a search category|
+|Displays restaurant info in the search limited view|limitedInfo()|Return restaurant info in both the limited and expanded views to the user|
+|Creates a template for the restaurant menu|returnMenu()|Return the Menu API's menu information|
+|Displays restaurant info in the search expanded view|expandedInfo()|Return a selected restaurant's public info|
+|Displays menu for specific restaurant|returnMenu(displaySearch)|Collaberate with the previous restaurant class to select specific API info|
+|Displays specific expanded info view for a selected restaurant|expandedInfo(displaySearch)|Retrive useful info including open hours, phone, etc.|
+|Accesses the Menu API for a selected restaurant|menu API (displaySearch, search)|Access the menu API's library|
+|Displays the Menu API in an organized method.|returnMenu(displaySearch)|Collaberate with the previous restaurant class to select specific Menu API info|
