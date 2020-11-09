@@ -1,22 +1,3 @@
-## _**11/8/2020 _**
-
-
-****## _Team: Foodies **
-
-Amber Dulz 
-
-Anastasia Gurskaia 
-
-Victor Matsyschen 
-
-Conner Hofheins
-Anna Tarasiuk_**
-
-
-[GitHub Link]( https://github.com/TeamOne2020/GroupProject )
-
- 
-
 
 | Roles| Team Member - Primary| Team Member - Secondary |
 | ------------- |:-------------:|:-----:|
