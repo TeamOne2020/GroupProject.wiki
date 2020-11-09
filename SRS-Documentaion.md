@@ -66,5 +66,21 @@ _**CRC Diagram**_
 
 | Class     | Collaborator      | Responsibility |
 | ------------- |:-------------|:-------------|
-| a | b  | c  |
+| User | Device Settings  | Configure the program's display and layout based on users' device settings.   |
+|  |Navigation   | Determine that the user navigates to various parts of the program.   |
+|  | -  | -  |
+|Search  |Search Category|Return the program's search options, including search by name or various categories.|
+|        | Search Options | Modify the results of the search based on search category |
+|   | -  | -  |
+|Restaurant   |Restaurant Info  | Return restaurant info in both the limited and expanded views to the user |
+|  |Menu Info  |Return the Menu API's menu information  |
+|  |External Links|Return a selected restaurant's public info  |
+|   | -  | -  |
+| External Info | Restaurant Class |Collaberate with the previous restaurant class to select specific API info  |
+|  | Restaurant API |Retrive useful info including open hours, phone, etc. |
+|   | -  | -  |
+| Menu |Menu API Library| Access the menu API's library |
+|  | Restaurant Class |Collaberate with the previous restaurant class to select specific Menu API info  |
+
+
 
