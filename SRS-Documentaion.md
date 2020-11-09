@@ -61,3 +61,10 @@ _**State Diagram**_
 
 _**Preliminary Interface Designs.**_
 ![](https://github.com/TeamOne2020/Images/blob/master/Menu%20App.png)
+
+_**CRC Diagram**_
+
+| Class     | Collaborator      | Responsibility |
+| ------------- |:-------------|:-------------|
+| a | b  | c  |
+
