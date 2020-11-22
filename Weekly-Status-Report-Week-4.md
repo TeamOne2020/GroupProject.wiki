@@ -24,9 +24,9 @@ _**Staffing**_
 
 | ID| Task Name| Dependencies | Resources | Duration | Start Date | Stop Date | Staff|
 | - |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-| 1 | Send necessary documents to Lead for Submission   | All team members finish  | - | - |11/15|All|
-| 2 | Submit Assignment via Canvas  | ID 1  | - | - |11/15| |All|
-| 3 | Continue API integration testing  | - | All | - |11/16| |All|
+| 1 | Send necessary documents to Lead for Submission   | All team members finish  | - | - |11/22|All|
+| 2 | Submit Assignment via Canvas  | ID 1  | - | - |11/22| |All|
+| 3 | Continue API integration testing  | - | All | - |11/23| |All|
 | 4 | Integrate test code into project html doc  | - | All | - |11/23| |All|
 
 
