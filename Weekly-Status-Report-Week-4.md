@@ -45,7 +45,7 @@ _**Staffing**_
 | 2 | Test found menu API   | 11/18 | Amber |  |
 | 3 | Updated WBS w/individuals activity logs  | 11/22 | Amber |
 | 4 | Continue API integration testing  | 11/20 | Victor|-|
-| 5 | Restaurant API testing  | 11/13 |Victor|
+| 5 | Restaurant API testing  | 11/13 |Victor, Anastasia|
 | 6 | Update API Calls and Data Models Wiki from last week | 11/14 | Victor| 11/15|
 | 7 | Upload menu item test app code to GitHub | 11/22 | Amber| - |
 | 8 | Create test API app for integration | 11/119 | Amber| -  |
