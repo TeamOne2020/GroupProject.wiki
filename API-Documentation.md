@@ -120,7 +120,7 @@ Response:
 
 `var req = unirest("GET", "https://us-restaurant-menus.p.rapidapi.com/restaurant/%7Bid%7D/menuitems");`
 
-Result:
+**Response**
 
 `"data":[25 items`<br/>
 `0:{14 items`<br/>
