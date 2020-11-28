@@ -7,14 +7,15 @@ US Menu API, also titled XYZ Menu API is a "freemium" restaurant database hosted
 
 **GET Restaurant By State:**
 
-`var req = unirest("GET", "https://us-restaurant-menus.p.rapidapi.com/restaurants/state/WA");`
+**`var req = unirest("GET", "https://us-restaurant-menus.p.rapidapi.com/restaurants/state/WA");`**
 
-Response:
+**Response** (Raw Output):
 
 `"result":{6 items` <br/>
 `"totalResults":7329`<br/>
 `"data":[25 items`<br/>
-`0:{10 items`<br/>
+`0:`<br/>
+`{10 items`<br/>
 `"geo":{2 items`<br/>
 `"lon":-122.21098`<br/>
 `"lat":47.707401`<br/>
@@ -36,11 +37,26 @@ Response:
 `"restaurant_name":"Garlic Jim's Famous Gourmet Pizza"`<br/>
 `}`<br/>
 
+**Response** (Formatted):
+
+Total Results: 7329<br/>
+Page: 1<br/>
+Array Element: 0<br/>
+Longitude: -122.21098<br/>
+Lattitude: 47.707401<br/>
+Hours: "NA"<br/>
+Address: 9758 Ne 119th Way KIRKLAND, WA 98034<br/>
+Restaurant phone:(425) 307-1122<br/>
+Restaurant ID:309060<br/>
+Price Range": $$$<br/>
+Cuisines: American, Pizza, Salads, Wings<br/>
+Name: Garlic Jim's Famous Gourmet Pizza<br/>
+
 **GET Restaurant By ZIP:**
 
 `var req = unirest("GET", "https://us-restaurant-menus.p.rapidapi.com/restaurants/zip_code/90210");`
 
-Result:
+**Response** (Raw Output):
 
 `"result":{6 items`<br/>
 `"totalResults":156`<br/>
@@ -48,24 +64,39 @@ Result:
 `0:{10 items`<br/>
 `"geo":{...}2 items`<br/>
 `"hours":" "`<br/>
-`"address":{5 items`<br/>
-`"city":"SEATTLE"`<br/>
-`"formatted":"2650 Ne University Vlg SEATTLE, WA 98105"`<br/>
-`"street":"2650 Ne University Vlg"`<br/>
-`"state":"WA"`<br/>
-`"postal_code":"98105"`<br/>
+`"address":{10 items`<br/>
+`"city":"Beverly Hills"`<br/>
+`"formatted":413 N Bedford Dr Beverly Hills, CA 90210`<br/>
+`"street":"413 N Bedford Dr"`<br/>
+`"state":"CA"`<br/>
+`"postal_code":"90210"`<br/>
 `}`<br/>
-`"restaurant_phone":"(206) 525-3565"`<br/>
-`"restaurant_id":57797`<br/>
+`"restaurant_phone":"(424) 285-8874"`<br/>
+`"restaurant_id":389069`<br/>
 `"price_range":"$$"`<br/>
 `"menus":[]0 items`<br/>
 `"price_range_100":2`<br/>
 `"cuisines":[2 items`<br/>
-`0:"American"`<br/>
-`1:"Pub Food"`<br/>
+`0:"Coffee &amp; Tea"`<br/>
+`1:"Sandwiches"`<br/>
 `]`<br/>
-`"restaurant_name":"The Ram Restaurant and Brewery"`<br/>
+`"restaurant_name":"Comoncy"`<br/>
 `}`<br/>
+
+**Response** (Formatted):
+
+Total Results: 133<br/>
+Page: 1<br/>
+Array Element: 0<br/>
+Longitude: -118.405348<br/>
+Lattitude: 34.06808<br/>
+Hours: ""Mon-Fri: 9am-5pm Sat: 9am-5pm"<br/>
+Address: 413 N Bedford Dr Beverly Hills, CA 90210<br/>
+Restaurant phone:(424) 285-8874<br/>
+Restaurant ID:389069<br/>
+Price Range": $$<br/>
+Cuisines: Coffee &amp; Tea, Sandwiches<br/>
+Name: Comoncy<br/>
 
 **GET Restaurant ID Search:**
 
@@ -96,13 +127,13 @@ Result:
 `"address":{...}5 items`<br/>
 `"cuisines":[...]3 items`<br/>
 `"geo":{...}2 items`<br/>
+`"menu_item_name":"Grilled Chicken Sandwich"`
 `"item_id":1274122903`<br/>
-`"menu_item_description":"chicken, shredded cheddar cheese, bacon, bits and tomatoes"`<br/>
-`"menu_item_name":"Grilled Chicken Salad "`<br/>
+`"menu_item_description":"all-white breast fried chicken grilled to perfection and served with lettuce, tomato and mayonnaise"`<br/>
 `"menu_item_pricing":[1 item`<br/>
 `0:{3 items`<br/>
 `"currency":"USD"`<br/>
-`"price":4.29`<br/>
+`"price":2.99`<br/>
 `"priceString":".29"`<br/>
 `}`<br/>
 `]`<br/>
@@ -111,5 +142,18 @@ Result:
 `"restaurant_id":168494`<br/>
 `"restaurant_name":"Dairy Queen"`<br/>
 `"restaurant_phone":"(989) 354-7056"`<br/>
-`"subsection":"Hot Eats - Salads"`<br/>
+`"subsection":"Sandwiches,Chicken,Hot Eats"`<br/>
 `"subsection_description":" "`<br/>
+
+**Response** (Formatted):
+
+Total Results: 77<br/>
+Page: 1<br/>
+Array Element: 0<br/>
+Restaurant Name: Dairy Queen<br/>
+Restaurant Phone:(989) 354-7056<br/>
+Menu Item Name: Grilled Chicken Sandwich<br/>
+Menu Item Description: All-white breast fried chicken grilled to perfection and served with lettuce, tomato, and mayonnaise.<br/>
+Menu Subsection: Sandwiches, Chicken, Hot Eats<br/>
+Price Range": $<br/>
+Price: $2.99<br/>
