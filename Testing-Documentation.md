@@ -20,5 +20,19 @@ _**Test Plan**_
 
 _**Test Results**_
 
-Does the Code Work?  System tests while coding functionality, unit, and integration.<br/>
+Does the code work?  System tests while coding functionality, unit, and integration.<br/>
 Does the working code solve the use case? Acceptance tests to meet initial user requirement (use case solution)
+
+_**Test For Current Restaurant Info Test Branch**_
+
+Launch Program - // Two prompt messages should appear in the center of the window. Input any number for the page number, and any number for the array number. If a string is added, the API will not recognize it. 
+
+View Program // The page should display the API page/array element at the bottom along with a search feature and two buttons.
+
+Enter int in the page search feature // Reloads page, feature not implemented yet.
+
+Press the Next Array button // new array element loads on the page.
+
+Press the Next Page button // no action, not implemented yet.
+
+
