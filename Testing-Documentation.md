@@ -25,7 +25,7 @@ Does the working code solve the use case? Acceptance tests to meet initial user 
 
 _**Test For Current Restaurant Info Test Branch**_
 
-Launch Program - // Two prompt messages should appear in the center of the window. Input any number for the page number, and any number for the array number. If a string is added, the API will not recognize it. 
+Launch Program // Two prompt messages should appear in the center of the window. Input any number for the page number, and any number for the array number. If a string is added, the API will not recognize it. 
 
 View Program // The page should display the API page/array element at the bottom along with a search feature and two buttons.
 
