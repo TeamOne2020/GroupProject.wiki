@@ -5,8 +5,8 @@
 Foodies <br/>
 
 **Team Members** <br/>
-Amber Dulz, Anastasia Gurskaia, Conner Hofheins, 
-Ganna Tarasiuk, Victor Matsyshen
+Amber Dulz, Anastasia Gurskaia, Anna Tarasiuk, Conner Hofheins, 
+Victor Matsyshen
 
 **Date** <br/>
 12/6/2020 <br/>
@@ -46,6 +46,9 @@ Proficient in Microsoft suite + Teams<br/>
 3 months experience in Linux, GitHub<br/>
 Team experience based only on other classes team projects<br/>
 
+**Anna Tarasiuk**<br/>
+Insert Individual skills here
+
 **Conner Hofheins**<br/>
 3 years of experience with HTML, C#, JS<br/>
 Proficient in photoshop and adobe suite of applications<br/>
@@ -70,6 +73,10 @@ Weekly team deliverable uploads. <br/>
 **Scribe** – Conner Hofheins<br/>
 Responsible for keeping team meeting notes and records.<br/>
 Compiling written assignments.<br/> 
+
+**Research** - Anna Tarasiuk<br/>
+Responsible for a majority of API call research and planning.<br/>
+Weekly research reports. <br/>
 
 The tasks and responsibilities between each team member are subject to change as we continue in this group project, roles are flexible and if additions or changes need to be made to the workload, we can re-appoint responsibilities. 
 
