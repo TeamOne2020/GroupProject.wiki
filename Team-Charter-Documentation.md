@@ -9,7 +9,7 @@ Amber Dulz, Anastasia Gurskaia, Conner Hofheins,
 Ganna Tarasiuk, Victor Matsyshen
 
 **Date** <br/>
-11/8/2020 <br/>
+12/6/2020 <br/>
 
 **Project Title** <br/>
 Menu App <br/>
