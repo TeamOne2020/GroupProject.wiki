@@ -2,12 +2,25 @@ The current list of API calls and data models listed below:
 
 ## _**US Menu API**_
 
-US Menu API, also titled XYZ Menu API is a "freemium" restaurant database hosted on RapidAPI. Link below: <br />
+US Menu API, also titled XYZ Menu API is a "freemium" restaurant database hosted on RapidAPI. <br />
+We began all API testing using this resource, until transitioning to a related resource: Documenu API. 
+
+
+Legacy Link: <br />
 [https://rapidapi.com/restaurantmenus/api/us-restaurant-menus?endpoint=apiendpoint_1a3a66d7-82b0-4e76-aa71-a61b44466703](https://rapidapi.com/restaurantmenus/api/us-restaurant-menus?endpoint=apiendpoint_1a3a66d7-82b0-4e76-aa71-a61b44466703)
+
+## _**Documenu API**_
+
+Related to the previously used US Menu API, this database was launched during the course of this project and builds on <br />
+the elements of that API. We transitioned over once realized that this API allowed for more query inputs and simplified our fetch functionality. <br />
+The most important new query selection was the fullmenu bool variable, which allows us to only display restaurants with recorded menus. 
+
+Link: <br />
+https://documenu.com/
 
 **GET Restaurant By State:**
 
-**`var req = unirest("GET", "https://us-restaurant-menus.p.rapidapi.com/restaurants/state/WA");`**
+**`fetch("https://us-restaurant-menus.p.rapidapi.com/v2/restaurants/state/WA?page=1&size=10`**
 
 **Response** (Raw Output):
 
