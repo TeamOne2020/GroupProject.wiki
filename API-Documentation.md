@@ -20,7 +20,7 @@ https://documenu.com/
 
 **GET Restaurant By State:**
 
-**`fetch("https://us-restaurant-menus.p.rapidapi.com/v2/restaurants/state/WA?page=1&size=10`**
+**`fetch("https://api.documenu.com/v2/restaurants/state/WA?page=1&size=10&fullmenu=true&exact=true&key=xxxxxxx`**
 
 **Response** (Raw Output):
 
@@ -67,7 +67,7 @@ Name: Garlic Jim's Famous Gourmet Pizza<br/>
 
 **GET Restaurant By ZIP:**
 
-`var req = unirest("GET", "https://us-restaurant-menus.p.rapidapi.com/restaurants/zip_code/90210");`
+**`fetch("https://api.documenu.com/v2/restaurants/zip_code/98015?page=1&size=10&fullmenu=true&exact=true&key=xxxxxxx`**
 
 **Response** (Raw Output):
 
@@ -111,9 +111,52 @@ Price Range": $$<br/>
 Cuisines: Coffee &amp; Tea, Sandwiches<br/>
 Name: Comoncy<br/>
 
+**GET Restaurant By Category:**
+
+**`fetch("https://api.documenu.com/v2/menuitems/search/geo/lat=/lon=/search=chicken?page=1&size=10&fullmenu=true&exact=true&key=xxxxxxx`**
+
+**Response** (Raw Output):
+
+`"result":{6 items`<br/>
+`"totalResults":463`<br/>
+`"data":[25 items`<br/>
+`0:{10 items`<br/>
+`"geo":{...}2 items`<br/>
+`"hours":" "`<br/>
+`"address":{10 items`<br/>
+`"city":"Sarasota"`<br/>
+`"formatted":5446 Fruitville Road Sarasota, FL 34232`<br/>
+`"street":"5446 Fruitville Road"`<br/>
+`"state":"FL"`<br/>
+`"postal_code":"34232"`<br/>
+`}`<br/>
+`"restaurant_phone":"(424) 285-8874"`<br/>
+`"restaurant_id":389069`<br/>
+`"price_range":"$$"`<br/>
+`"menus":[]0 items`<br/>
+`"price_range_100":3`<br/>
+`"cuisines":[2 items`<br/>
+`0:"Fried Chicken; Chicken Brisket"`<br/>
+`1:"Chicken Soup"`<br/>
+`]`<br/>
+`"restaurant_name":"Argo Pub"`<br/>
+`}`<br/>
+
+**Response** (Formatted):
+
+Total Results: 463<br/>
+Page: 1<br/>
+Array Element: 0<br/>
+Address: 5446 Fruitville Road Sarasota, FL 34232<br/>
+Restaurant phone:(453) 246-2076<br/>
+Restaurant ID:381866<br/>
+Price Range": $$$<br/>
+Cuisines: Fried Chicken, Chicken Brisket, Chicken Soup<br/>
+Name: Argo Pub<br/>
+
 **GET Restaurant ID Search:**
 
-`var req = unirest("GET", "https://us-restaurant-menus.p.rapidapi.com/restaurants/search/ids");`
+**`fetch("https://api.documenu.com/v2/restaurant/47689903117410820?page=1&size=10&fullmenu=true&exact=true&key=xxxxxxx`**
 
 Response:
 `{1 item`<br/>
