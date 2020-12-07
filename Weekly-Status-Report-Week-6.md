@@ -52,6 +52,10 @@ _**Staffing**_
 | 9 | Expand Recommended Search | 12/3 | Victor|-|
 | 10 | Work on pseudocode | 12/3 | Victor|-|
 | 11 |Updated github documents | 12/4 | Victor|-|
+| 12 |Research Bootstrap themes | 12/2 | Conner|-|
+| 13 |Found and added bootstrap theme to the first 3 pages of app | 12/6 | Conner|-|
+
+
 
 
 **_Activity Summary_**
